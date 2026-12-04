@@ -1,9 +1,9 @@
 // Offline support. The page itself is always fetched fresh when there is a connection,
 // so a headset never gets stuck on an old version; the saved copy is only used offline.
-const CACHE = 'pole-inspection-v8';
+const CACHE = 'pole-inspection-v12';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png',
   './assets/tree.glb', './assets/bush.glb', './assets/grass.glb', './assets/poles.glb',
-  './assets/ground_diff.webp', './assets/ground_nor.webp', './assets/ground_arm.webp',
+  './assets/litter_diff.webp', './assets/litter_nor.webp', './assets/litter_rough.webp', './assets/dirt_diff.webp', './assets/dirt_nor.webp', './assets/dirt_rough.webp',
   './assets/rock_diff.webp', './assets/rock_nor.webp', './assets/rock_rough.webp',
   './assets/intro_0.mp3', './assets/intro_1.mp3', './assets/intro_2.mp3', './assets/intro_3.mp3', './assets/intro_4.mp3', './assets/intro_5.mp3',
   './assets/intro_vr_2.mp3', './assets/intro_vr_3.mp3'];
